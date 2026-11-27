@@ -47,7 +47,7 @@ With a premium account you get:
 - extended access to the AI assistant and tasks from interviews at top companies;
 - the ability to issue personalised certificates.
 
-Premium lasts 6 months from the date of payment. All the progress you made before the purchase is kept and still counts towards your certificates. Once premium expires, the account becomes free again, while your progress and any certificates you have already issued stay with you.
+Premium lasts 3 or 12 months from the date of payment; you choose the period at checkout. All the progress you made before the purchase is kept and still counts towards your certificates. Once premium expires, the account becomes free again, while your progress and any certificates you have already issued stay with you.
 
 By buying a premium account you also support the development of Python Academy and help us create new learning materials and features.
 
